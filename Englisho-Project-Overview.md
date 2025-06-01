@@ -33,4 +33,15 @@ ProjectXApp is designed to help users find word meanings, pronunciations, and ex
 - CSS Transitions & JS Scroll Animations
 
 ## 📁 Project Structure
-
+ProjectXApp.github.io/
+│── index.html         # Main home page
+│── index1.html        # Dictionary interface page
+│── service.html       # Services section
+│── about.html         # About us page
+│── contact.html       # Contact information page
+│── index1.js          # JavaScript for dictionary functionality
+│── global1.css        # Global styles
+│── index.css          # Main stylesheet
+│── assets/            # Images, icons, and fonts
+│── Logo.jpeg          # Website logo
+│── arrowbackwardcircle.svg # Skip button icon
